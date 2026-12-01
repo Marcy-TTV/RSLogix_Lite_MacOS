@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.app/
+*.icns
+*.ico
+*.log
+*.[eE][xX][eE]
+*.[dD][lL][lL]
+*.[mM][sS][iI]
+*.[cC][aA][bB]
+*.[rR][sS][sS]
+*.tar.xz
+*.zip
+work/
+prefix/
