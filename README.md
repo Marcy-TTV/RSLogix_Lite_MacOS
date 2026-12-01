@@ -1,12 +1,14 @@
-# RSLogix Lite sur macOS
+# Lanceur communautaire pour RSLogix Micro sur macOS
 
 Lanceur Swift ARM64 pour **RSLogix Micro Starter Lite 8.30.00**. Il ouvre l’éditeur Windows via Wine 11.21 depuis le Finder ou le Dock, sans machine virtuelle Windows.
+
+> Projet indépendant, sans affiliation à Rockwell Automation. RSLogix et RSLogix Micro sont des marques de Rockwell Automation.
 
 ## Prérequis
 
 - Un Mac Apple Silicon avec Rosetta 2.
 - Python 3 et les outils de ligne de commande Xcode pour compiler le lanceur.
-- [Wine Devel 11.21 pour macOS](https://github.com/Gcenx/macOS_Wine_builds/releases/tag/11.21) et un préfixe Wine dans lequel RSLogix Micro Starter Lite est déjà installé.
+- [Wine Devel 11.21 pour macOS](https://github.com/Gcenx/macOS_Wine_builds/releases/tag/11.21) et un préfixe Wine dans lequel tu as installé une copie de RSLogix Micro Starter Lite obtenue auprès d’une source autorisée. Les conditions de licence de Rockwell s’appliquent à cette copie.
 
 ## Compiler
 
@@ -16,7 +18,7 @@ Depuis la racine du dépôt, indique le chemin vers ton exemplaire de `Rs500.exe
 ./build.sh "/chemin/vers/Rs500.exe" "./RSLogix Micro.app"
 ```
 
-Le script extrait l’icône depuis cet exécutable et construit le bundle macOS.
+Le dépôt distribue le code source du lanceur. Le script extrait l’icône de ta copie de `Rs500.exe` et construit le bundle macOS localement. Vérifie les droits de redistribution avant de publier un bundle contenant l’icône ou des fichiers Rockwell.
 
 ## Premier lancement
 
